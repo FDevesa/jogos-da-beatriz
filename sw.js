@@ -1,6 +1,6 @@
 // Os Jogos da Beatriz: guarda o menu e todos os jogos no tablet para funcionarem sem internet.
 // Ao adicionar um jogo: acrescentar os ficheiros a FILES e subir a versão de CACHE.
-const CACHE='jogos-v1';
+const CACHE='jogos-v2';
 const FILES=[
   './','index.html','manifest.webmanifest','games.json','icon-192.png','icon-512.png',
   'tabuada/','tabuada/index.html','tabuada/icon.png'

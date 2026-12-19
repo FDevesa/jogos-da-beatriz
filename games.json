@@ -1,3 +1,8 @@
 [
-  {"slug": "tabuada", "title": "A Tabuada", "description": "Treino e Desafio de 1 minuto com a Olivia e a Estrela", "icon": "icon.png"}
+ {
+  "slug": "tabuada",
+  "title": "A Matemática",
+  "description": "Multiplicação, divisão, soma e subtração com a Olivia e a Estrela",
+  "icon": "icon.png"
+ }
 ]
